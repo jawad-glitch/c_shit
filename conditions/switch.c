@@ -11,34 +11,34 @@ int main(){
     that are available.
     */
 
-    int day;
-    printf("pls enter a day between (1-7): ")
-    scanf("%d", %day)
+    char day;
+    printf("pls enter a day between (a-f): ");
+    scanf("%c", &day);
 
     switch (day){
-        case 1:
+        case 'a':
             printf("Today is Monday");
             break; //so that it breaks and doesnt print all the cases
-        case 2:
+        case 'b':
             printf("Today is Tuesday");
             break;
-        case 3:
+        case 'c':
             printf("Today is Wednesday");
             break;
-        case 4:
+        case 'd':
             printf("Today is Thursday");
             break;
-        case 5:
+        case 'e':
             printf("Today is Friday");
             break;
-        case 6:
+        case 'f':
             printf("Today is Saturday");
             break;
-        case 7:
-            printf("Today is Sunday");
-            break;
-        default: //for someone enters a value which is not 1-7 (so its like an 'else' statement)
-            printf("Sorry the value u have given is invalid..");
-            break;
+        // case 7:
+        //     printf("Today is Sunday");
+        //     break;
+        // default: //for someone enters a value which is not 1-7 (so its like an 'else' statement)
+        //     printf("Sorry the value u have given is invalid..");
+        //     break;
     }
 }
